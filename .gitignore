@@ -1,0 +1,10 @@
+# Obsidian workspace state (local UI, not vault content)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+
+# macOS
+.DS_Store
+
+# Cache
+.obsidian/cache

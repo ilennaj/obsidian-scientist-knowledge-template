@@ -1,0 +1,99 @@
+---
+type: literature-note
+title:
+tags:
+  - literature
+  - priority-interest/
+authors: []
+year:
+journal-or-publisher:
+doi-or-url:
+date-read:
+last-updated:
+priority-interests: []
+study-type:
+  # Options: empirical | review | meta-analysis | theoretical | methods | book | preprint | report | other
+---
+
+# {{title}}
+
+> **Node type:** Literature — summary and key takeaways from a single source. Interpretation goes in [[07 Syntheses/_Index|Syntheses]].
+
+---
+
+## Citation
+
+> Authors (Year). *Title*. Journal/Publisher. DOI/URL.
+
+---
+
+## Main Argument / Thesis
+
+*One to two sentences: what is the central claim or contribution of this work?*
+
+---
+
+## Key Points
+
+1.
+2.
+3.
+4.
+5.
+
+*Ordered by importance, not by appearance in the source. Keep each point to one sentence.*
+
+---
+
+## Methods
+
+*Optional — for empirical work. What was measured, how, in what population/system, at what scale?*
+
+- **Design:**
+- **Sample/System:**
+- **Key measures:**
+- **Analysis approach:**
+
+---
+
+## Key Findings
+
+*Specific results, if empirical. Distinguish from the Key Points above, which cover claims.*
+
+-
+-
+-
+
+---
+
+## Key Takeaways
+
+*What does this source contribute that matters for the priority interests it touches? Keep to what the source itself supports.*
+
+-
+-
+
+---
+
+## Limitations Noted by Authors
+
+-
+
+---
+
+## Related Nodes
+
+- **Primary Nodes:**
+- **Relationship Nodes:**
+- **Other Literature:**
+- **Priority Interests:**
+
+---
+
+## Open Questions This Raised
+
+- [[08 Open Questions/]]
+
+---
+
+*Last updated: {{date}}*

@@ -1,0 +1,95 @@
+---
+type: priority-interest
+title:
+tags:
+  - priority-interest
+  - status/active
+date-created:
+last-updated:
+parent-interest: "[[]]"
+child-interests: []
+status:
+  # Options: active | dormant | archived
+---
+
+# {{title}}
+
+> **Node type:** Priority Interest — a core organizing theme. This is not a summary of content; it is a map of where content lives and how it relates to this interest.
+
+---
+
+## Description
+
+*What is this interest, broadly? What domain or question space does it occupy?*
+
+---
+
+## Core Questions
+
+*The 3–5 key questions that define the frontier of this interest. These should change over time.*
+
+1.
+2.
+3.
+
+---
+
+## Primary Nodes
+
+*Key information units that are central to this interest.*
+
+- [[02 Primary Nodes/]]
+- [[02 Primary Nodes/]]
+
+---
+
+## Relationship Nodes
+
+*Key connections between concepts within this interest.*
+
+- [[03 Relationship Nodes/]]
+
+---
+
+## Literature
+
+*Papers, books, and articles most relevant to this interest.*
+
+- [[04 Literature/]]
+- [[04 Literature/]]
+
+---
+
+## Active Projects
+
+- [[05 Projects/]]
+
+---
+
+## Open Questions
+
+*Unresolved questions that belong to this interest.*
+
+- [[08 Open Questions/]]
+
+---
+
+## Relationship to Other Priority Interests
+
+| Interest | Relationship Type | Notes |
+|---|---|---|
+| [[01 Priority Interests/]] | overlaps / diverges / feeds / is fed by |  |
+
+---
+
+## Evolution Log
+
+*How has this interest changed, split, or narrowed over time?*
+
+| Date | Change | Reason |
+|---|---|---|
+| {{date}} | Created |  |
+
+---
+
+*Last updated: {{date}}*
