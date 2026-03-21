@@ -4,13 +4,19 @@ Reading Notes cover all reading sources: papers, books, articles, reports, blog 
 
 | File | Purpose | Lives here? |
 |---|---|---|
-| **Citation note** | What the source is — metadata, main argument, key points, reception | ✅ `04 Reading Notes/` |
-| **Reading journal** | Your thoughts, reactions, and questions *as you read* — raw, voice-preserved, dictation-friendly | ✅ `04 Reading Notes/` |
+| **Citation note** | What the source is — metadata, main argument, key points, reception | ✅ `04 Reading Notes/[Source Name]/` |
+| **Reading journal** | Your thoughts, reactions, and questions *as you read* — raw, voice-preserved, dictation-friendly | ✅ `04 Reading Notes/[Source Name]/` |
 | **Synthesis** | Emergent ideas that transcend the source — only created on request | ❌ `07 Syntheses/` (linked from here) |
 
-The citation note and reading journal always stay separate. They never merge. Syntheses live in `07 Syntheses/` and are linked back to the relevant reading note bundle.
+Each source gets its own subdirectory inside `04 Reading Notes/`. The citation note and reading journal live together in that subdirectory, always kept separate from each other. Syntheses live in `07 Syntheses/` and link back.
 
-Naming convention: `[Author(s) Year — Short Title — Citation].md` and `[Author(s) Year — Short Title — Reading Journal].md`
+Directory and file naming:
+```
+04 Reading Notes/
+  [Author(s) Year — Short Title]/
+    [Author(s) Year — Short Title — Citation].md
+    [Author(s) Year — Short Title — Reading Journal].md
+```
 
 ---
 
@@ -18,7 +24,7 @@ Naming convention: `[Author(s) Year — Short Title — Citation].md` and `[Auth
 
 *Sources currently being read.*
 
--
+- [[Agüera y Arcas 2025 — What Is Intelligence — Citation|Agüera y Arcas 2025 — *What Is Intelligence?*]] — reading journal active
 
 ---
 
@@ -34,11 +40,11 @@ Naming convention: `[Author(s) Year — Short Title — Citation].md` and `[Auth
 
 ### Books
 
--
+- [[Agüera y Arcas 2025 — What Is Intelligence — Citation|Agüera y Arcas 2025 — *What Is Intelligence?*]]
 
 ### Papers
 
--
+- [[Prinz et al 2004 — similar network activity from disparate circuit parameters — Citation|Prinz et al 2004 — similar network activity from disparate circuit parameters]] *(citation stub)*
 
 ### Articles & Blog Posts
 
@@ -76,9 +82,11 @@ SORT year DESC
 3. Link both to each other in their frontmatter/body
 4. If a synthesis emerges, create it in `07 Syntheses/` and link back here
 
-Save to: `04 Reading Notes/[Author Year — Short Title — Citation].md`
+Create a subdirectory: `04 Reading Notes/[Author Year — Short Title]/`
 
-Naming convention: `Smith et al 2023 — short title — Citation` and `Smith et al 2023 — short title — Reading Journal`
+Save files to:
+- `04 Reading Notes/Smith et al 2023 — short title/Smith et al 2023 — short title — Citation.md`
+- `04 Reading Notes/Smith et al 2023 — short title/Smith et al 2023 — short title — Reading Journal.md`
 
 ---
 

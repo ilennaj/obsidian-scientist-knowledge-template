@@ -16,20 +16,29 @@ Every reading source gets up to three related files. They are always kept separa
 
 ---
 
-## Naming Convention
+## Directory and File Structure
+
+Each source gets its own subdirectory inside `04 Reading Notes/`:
 
 ```
-[Author(s) Year — Short Title — Citation].md              ← citation note
-[Author(s) Year — Short Title — Reading Journal].md       ← reading journal
+04 Reading Notes/
+  [Author(s) Year — Short Title]/
+    [Author(s) Year — Short Title — Citation].md
+    [Author(s) Year — Short Title — Reading Journal].md
 ```
 
 Examples:
-- `Agüera y Arcas 2025 — What Is Intelligence — Citation.md`
-- `Agüera y Arcas 2025 — What Is Intelligence — Reading Journal.md`
-- `Richards et al 2019 — dendritic computation — Citation.md`
-- `Richards et al 2019 — dendritic computation — Reading Journal.md`
+```
+04 Reading Notes/
+  Agüera y Arcas 2025 — What Is Intelligence/
+    Agüera y Arcas 2025 — What Is Intelligence — Citation.md
+    Agüera y Arcas 2025 — What Is Intelligence — Reading Journal.md
+  Richards et al 2019 — dendritic computation/
+    Richards et al 2019 — dendritic computation — Citation.md
+    Richards et al 2019 — dendritic computation — Reading Journal.md
+```
 
-Both files save to: `04 Reading Notes/`
+**Important for relative links inside these files:** because files are two levels deep (`04 Reading Notes/[Source]/[File].md`), all relative wikilinks to other vault sections must use `../../` to reach the vault root — e.g., `[[../../07 Syntheses/_Index|Syntheses]]`, `[[../../02 Primary Nodes/Marr's Levels of Analysis|Marr's Levels of Analysis]]`.
 
 ---
 
