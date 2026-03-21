@@ -123,4 +123,12 @@ Without Dataview, the query blocks appear as inert code blocks. The vault works 
 
 ## License
 
-This template is released under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) — use it freely, no attribution required.
+This template is licensed under [CC BY 4.0 (Creative Commons Attribution 4.0 International)](https://creativecommons.org/licenses/by/4.0/).
+
+You are free to use, adapt, and redistribute this template for any purpose, including commercially. **Attribution is required.** Any use must include:
+
+- Credit to the original author (Ilenna Jones)
+- A link to the original repository: [github.com/ilennaj/obsidian-scientist-knowledge-template](https://github.com/ilennaj/obsidian-scientist-knowledge-template)
+- An indication of whether changes were made
+
+See the [`LICENSE`](./LICENSE) file for full terms.
