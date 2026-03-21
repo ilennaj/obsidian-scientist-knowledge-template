@@ -11,7 +11,7 @@
 | [[01 Priority Interests/_Index\|01 Priority Interests]] | Core organizing themes; can split and evolve over time |
 | [[02 Primary Nodes/_Index\|02 Primary Nodes]] | Factual/summary information nodes — what things are |
 | [[03 Relationship Nodes/_Index\|03 Relationship Nodes]] | How information connects across nodes — agreements, contradictions, questions |
-| [[04 Literature/_Index\|04 Literature]] | Summaries and key takeaways from papers, books, and articles |
+| [[04 Reading Notes/_Index\|04 Reading Notes]] | Citation notes and reading journals — one bundle per source (paper, book, article, blog post) |
 | [[05 Projects/_Index\|05 Projects]] | Active projects with goals, timelines, and plans |
 | [[06 Meetings/_Index\|06 Meetings]] | Meeting notes and decisions |
 | [[07 Syntheses/_Index\|07 Syntheses]] | Cross-node interpretations, logic chains, audience-specific framings |
@@ -25,7 +25,7 @@
 
 - **Primary Node** — a bounded information unit (concept, entity, study, dataset). Factual and summarized only; no interpretation.
 - **Relationship Node** — a mapping of how two or more nodes relate. Like a disambiguation page: connects through questions, goals, agreements, or contradictions.
-- **Literature Note** — summary of a paper, book, or article. Main argument, key points, takeaways, and source.
+- **Reading Note Bundle** — two files per source: a citation note (what the source is, main argument, key points) and a reading journal (raw reactions as you read — voice-preserved, dictation-friendly). Syntheses that arise go in `07 Syntheses/` and link back.
 - **Skill Note** — understanding of a method, technique, or tool. Tracks both objective content and personal learning state.
 - **Project** — goal-driven work unit with a timeline and open questions.
 - **Meeting Note** — dated record of discussion, decisions, and action items.
@@ -40,7 +40,7 @@
 |---|---|
 | `#primary-node` | Primary Nodes |
 | `#relationship-node` | Relationship Nodes |
-| `#literature` | Literature Notes |
+| `#literature` | Citation notes and reading journals (Reading Note Bundles) |
 | `#project` | Projects |
 | `#meeting` | Meeting Notes |
 | `#synthesis` | Syntheses |
@@ -57,7 +57,8 @@
 
 - [[09 Templates/T Primary Node|New Primary Node →]]
 - [[09 Templates/T Relationship Node|New Relationship Node →]]
-- [[09 Templates/T Literature Note|New Literature Note →]]
+- [[09 Templates/T Literature Note|New Citation Note →]]
+- [[09 Templates/T Reading Journal|New Reading Journal →]]
 - [[09 Templates/T Project|New Project →]]
 - [[09 Templates/T Meeting Note|New Meeting Note →]]
 - [[09 Templates/T Synthesis|New Synthesis →]]

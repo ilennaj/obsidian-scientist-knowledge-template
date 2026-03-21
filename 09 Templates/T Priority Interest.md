@@ -55,8 +55,8 @@ status:
 
 *Papers, books, and articles most relevant to this interest.*
 
-- [[04 Literature/]]
-- [[04 Literature/]]
+- [[04 Reading Notes/]]
+- [[04 Reading Notes/]]
 
 ---
 

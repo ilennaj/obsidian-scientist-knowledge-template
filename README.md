@@ -18,7 +18,7 @@ Built for the reality of scientific work: high-volume, high-resolution informati
 | `01 Priority Interests/` | Core organizing themes; can split and evolve over time |
 | `02 Primary Nodes/` | Factual/summary information — what things are |
 | `03 Relationship Nodes/` | How information connects — agreements, contradictions, questions |
-| `04 Literature/` | Paper, book, and article summaries |
+| `04 Reading Notes/` | Citation notes and reading journals for papers, books, articles, blog posts — one bundle per source |
 | `05 Projects/` | Goal-driven work with timelines and decisions |
 | `06 Meetings/` | Dated records of discussion and action items |
 | `07 Syntheses/` | Cross-source interpretations for specific audiences/goals |
@@ -99,7 +99,7 @@ Without Dataview, the query blocks appear as inert code blocks. The vault works 
 |---|---|
 | **Primary Node** | You want to capture what something *is* — factual, close to the source, no interpretation |
 | **Relationship Node** | You want to map *how* two or more things connect — agreements, contradictions, open questions |
-| **Literature Note** | Summarizing a paper, book, or article — main argument, key points, takeaways |
+| **Reading Note Bundle** | Two files per source: a citation note (main argument, key points) + a reading journal (raw reactions as you read, voice-preserved) |
 | **Skill Note** | Learning a method or technique — tracks both objective content and personal understanding level |
 | **Synthesis** | Integrating across sources with a specific audience, context, and goal in mind |
 | **Open Question** | One focused unanswered question — tied to where it came from |
@@ -111,7 +111,7 @@ Without Dataview, the query blocks appear as inert code blocks. The vault works 
 
 ## Recommended Workflow
 
-1. **New information comes in** → create a Primary Node or Literature Note (no interpretation yet)
+1. **New information comes in** → create a Primary Node or Reading Note Bundle (citation note first; start a reading journal when actively reading)
 2. **Notice a connection** → create a Relationship Node linking the relevant nodes
 3. **Have something to say** → create a Synthesis with explicit audience/context/goal
 4. **Something is unclear** → create an Open Question linked to its origin
