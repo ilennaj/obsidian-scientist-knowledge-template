@@ -24,7 +24,7 @@ Directory and file naming:
 
 *Sources currently being read.*
 
-- [[Agüera y Arcas 2025 — What Is Intelligence — Citation|Agüera y Arcas 2025 — *What Is Intelligence?*]] — reading journal active
+-
 
 ---
 
@@ -40,11 +40,11 @@ Directory and file naming:
 
 ### Books
 
-- [[Agüera y Arcas 2025 — What Is Intelligence — Citation|Agüera y Arcas 2025 — *What Is Intelligence?*]]
+-
 
 ### Papers
 
-- [[Prinz et al 2004 — similar network activity from disparate circuit parameters — Citation|Prinz et al 2004 — similar network activity from disparate circuit parameters]] *(citation stub)*
+-
 
 ### Articles & Blog Posts
 

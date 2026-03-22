@@ -30,15 +30,15 @@ Each source gets its own subdirectory inside `04 Reading Notes/`:
 Examples:
 ```
 04 Reading Notes/
-  Agüera y Arcas 2025 — What Is Intelligence/
-    Agüera y Arcas 2025 — What Is Intelligence — Citation.md
-    Agüera y Arcas 2025 — What Is Intelligence — Reading Journal.md
-  Richards et al 2019 — dendritic computation/
-    Richards et al 2019 — dendritic computation — Citation.md
-    Richards et al 2019 — dendritic computation — Reading Journal.md
+  Smith et al 2023 — short title/
+    Smith et al 2023 — short title — Citation.md
+    Smith et al 2023 — short title — Reading Journal.md
+  Jones 2021 — another source title/
+    Jones 2021 — another source title — Citation.md
+    Jones 2021 — another source title — Reading Journal.md
 ```
 
-**Important for relative links inside these files:** because files are two levels deep (`04 Reading Notes/[Source]/[File].md`), all relative wikilinks to other vault sections must use `../../` to reach the vault root — e.g., `[[../../07 Syntheses/_Index|Syntheses]]`, `[[../../02 Primary Nodes/Marr's Levels of Analysis|Marr's Levels of Analysis]]`.
+**Important for relative links inside these files:** because files are two levels deep (`04 Reading Notes/[Source]/[File].md`), all relative wikilinks to other vault sections must use `../../` to reach the vault root — e.g., `[[../../07 Syntheses/_Index|Syntheses]]`, `[[../../02 Primary Nodes/Some Concept|Some Concept]]`.
 
 ---
 
