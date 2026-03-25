@@ -16,6 +16,7 @@ All templates for note creation. Copy a template to the appropriate section fold
 | [[T Meeting Note]] | A dated record of a meeting |
 | [[T Project]] | A goal-driven work unit with milestones |
 | [[T Priority Interest]] | A core organizing theme for the vault |
+| [[T Daily Note]] | Raw daily processing and planning note — AI adds Suggested Links only |
 
 ---
 

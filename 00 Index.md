@@ -18,6 +18,7 @@
 | [[08 Open Questions/_Index\|08 Open Questions]] | Outstanding questions, unresolved tensions, follow-ups |
 | [[09 Templates/_Index\|09 Templates]] | Note templates for each node type |
 | [[10 Methods & Skills/_Index\|10 Methods & Skills]] | Skill and method notes — statistics, analyses, computation; tracks learning progression |
+| [[11 Daily Notes/_Index\|11 Daily Notes]] | Raw daily processing and planning notes — voice-preserved, AI adds suggested links only |
 
 ---
 
@@ -31,6 +32,7 @@
 - **Meeting Note** — dated record of discussion, decisions, and action items.
 - **Synthesis** — interpretation, logic chain, or narrative that integrates multiple nodes. Explicitly labeled as synthesis.
 - **Open Question** — an unanswered or partially answered question. Linked to source context and related nodes.
+- **Daily Note** — raw daily processing and planning note. Voice-preserved; the language model never edits content. The AI-Suggested Links section at the bottom is the only AI contribution.
 
 ---
 
@@ -50,6 +52,7 @@
 | `#understanding/[level]` | introduced, familiar, working, fluent, deep |
 | `#priority-interest/[name]` | Any note tied to a Priority Interest |
 | `#status/active` `#status/dormant` `#status/archived` | Projects, Interests |
+| `#daily-note` | Daily Notes |
 
 ---
 
@@ -64,6 +67,7 @@
 - [[09 Templates/T Synthesis|New Synthesis →]]
 - [[09 Templates/T Open Question|New Open Question →]]
 - [[09 Templates/T Skill Note|New Skill Note →]]
+- [[09 Templates/T Daily Note|New Daily Note →]]
 
 ---
 

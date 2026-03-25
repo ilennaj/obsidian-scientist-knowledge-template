@@ -25,6 +25,8 @@ Built for the reality of scientific work: high-volume, high-resolution informati
 | `08 Open Questions/` | Focused unanswered questions, tracked by status |
 | `09 Templates/` | Note templates for each type |
 | `10 Methods & Skills/` | Method/technique notes with explicit learning tracking |
+| `11 Daily Notes/` | Daily processing notes — raw planning, focus, and reflection; AI-Suggested Links only |
+| `_skills/` | Installable Claude skills for AI-assisted vault workflows |
 
 See `00 Objectives.md` for the reasoning behind each distinction (especially Primary Node vs. Synthesis, and Skill Note vs. Primary Node).
 
@@ -81,6 +83,28 @@ git push origin main
 
 ---
 
+### Optional: Install Claude Skills
+
+This vault includes a `_skills/` folder with installable Claude skills — agent workflows that help maintain the vault using [Claude's Cowork mode](https://claude.ai). Skills automate multi-step tasks while respecting the vault's node-type philosophy: voice-preserved notes are never touched; AI-collaborative nodes are updated surgically with your confirmation.
+
+#### Available skills
+
+**`daily-note-sync`** — Reads a daily note and propagates structured knowledge forward into your AI-collaborative nodes (Syntheses, Open Questions, Project Notes, Primary Nodes). Proposes all changes before applying anything; never modifies your raw Processing or Today's Focus content.
+
+Invoke it by typing `/daily-note-sync` (defaults to today) or `/daily-note-sync YYYY-MM-DD` for a specific date.
+
+#### How to install
+
+Skills require [Claude's Cowork mode](https://claude.ai) (desktop app).
+
+1. Open the `_skills/` folder in Finder (or your file manager)
+2. Double-click `daily-note-sync.skill` — Cowork will show an **"Install skill"** prompt
+3. Click Install — the skill is now available in any Cowork session
+
+> The `.skill` files in this folder are self-contained and do not require any additional setup. No API keys, no configuration files.
+
+---
+
 ### Optional: Enable Dataview
 
 The section `_Index.md` files include [Dataview](https://github.com/blacksmithgu/obsidian-dataview) queries that auto-populate tables of recent notes, notes by status, etc. To enable them:
@@ -106,6 +130,7 @@ Without Dataview, the query blocks appear as inert code blocks. The vault works 
 | **Project** | Goal-driven work with milestones and decisions |
 | **Meeting Note** | Dated record — points discussed, decisions made, action items |
 | **Priority Interest** | A core organizing theme — links to all related content; can split as it grows |
+| **Daily Note** | Voice-preserved daily processing — planning, focus, raw reflection; AI contributes only suggested links |
 
 ---
 
@@ -118,6 +143,7 @@ Without Dataview, the query blocks appear as inert code blocks. The vault works 
 5. **Learning a method** → create a Skill Note; update the `understanding-level` as you go
 6. **Working on something** → create a Project; link it to relevant nodes and questions
 7. **After a meeting** → create a Meeting Note; migrate any new knowledge to proper nodes
+8. **At the start or end of a day** → write a Daily Note; run `/daily-note-sync` to propagate insights to the rest of the vault
 
 ---
 
