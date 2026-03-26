@@ -34,12 +34,12 @@ status:
 
 ---
 
-## Primary Nodes
+## Knowledge Nodes
 
 *Key information units that are central to this interest.*
 
-- [[02 Primary Nodes/]]
-- [[02 Primary Nodes/]]
+- [[02 Knowledge Nodes/]]
+- [[02 Knowledge Nodes/]]
 
 ---
 
@@ -71,6 +71,14 @@ status:
 *Unresolved questions that belong to this interest.*
 
 - [[08 Open Questions/]]
+
+---
+
+## Skill Notes
+
+*Methods and techniques you are learning that are central to pursuing this interest.*
+
+- [[10 Methods & Skills/]]
 
 ---
 

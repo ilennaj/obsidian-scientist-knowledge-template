@@ -9,7 +9,7 @@ last-updated:
 nodes-connected: []
 priority-interests: []
 relationship-type:
-  # Options: agreement | contradiction | open-question | goal-alignment | methodological | causal | definitional | sequential
+  # Options: agreement | contradiction | question-raising | goal-alignment | methodological | causal | definitional | sequential
 ---
 
 # {{title}}
@@ -28,8 +28,8 @@ relationship-type:
 
 | Node | Type | Role in This Relationship |
 |---|---|---|
-| [[]] | Primary Node |  |
-| [[]] | Primary Node |  |
+| [[]] | Knowledge Node |  |
+| [[]] | Knowledge Node |  |
 | [[]] | Literature |  |
 
 ---

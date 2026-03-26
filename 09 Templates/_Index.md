@@ -6,7 +6,7 @@ All templates for note creation. Copy a template to the appropriate section fold
 
 | Template | Use For |
 |---|---|
-| [[T Primary Node]] | A concept, entity, dataset, or finding — factual content only |
+| [[T Knowledge Node]] | A concept, entity, dataset, or finding — factual content only |
 | [[T Relationship Node]] | A mapping of how two or more nodes connect |
 | [[T Literature Note]] | Citation note — what a source is (one half of a reading note bundle) |
 | [[T Reading Journal]] | Reading journal — your reactions as you read (other half of the bundle) |

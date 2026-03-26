@@ -8,8 +8,9 @@
 
 | Section | Purpose |
 |---|---|
+| [[00 Designer's Guide\|00 Designer's Guide]] | Philosophy and practical guide — when and how to create each note type |
 | [[01 Priority Interests/_Index\|01 Priority Interests]] | Core organizing themes; can split and evolve over time |
-| [[02 Primary Nodes/_Index\|02 Primary Nodes]] | Factual/summary information nodes — what things are |
+| [[02 Knowledge Nodes/_Index\|02 Knowledge Nodes]] | Factual/summary information nodes — what things are |
 | [[03 Relationship Nodes/_Index\|03 Relationship Nodes]] | How information connects across nodes — agreements, contradictions, questions |
 | [[04 Reading Notes/_Index\|04 Reading Notes]] | Citation notes and reading journals — one bundle per source (paper, book, article, blog post) |
 | [[05 Projects/_Index\|05 Projects]] | Active projects with goals, timelines, and plans |
@@ -24,7 +25,7 @@
 
 ## Note Types at a Glance
 
-- **Primary Node** — a bounded information unit (concept, entity, study, dataset). Factual and summarized only; no interpretation.
+- **Knowledge Node** — a bounded information unit (concept, entity, study, dataset). Factual and summarized only; no interpretation.
 - **Relationship Node** — a mapping of how two or more nodes relate. Like a disambiguation page: connects through questions, goals, agreements, or contradictions.
 - **Reading Note Bundle** — two files per source: a citation note (what the source is, main argument, key points) and a reading journal (raw reactions as you read — voice-preserved, dictation-friendly). Syntheses that arise go in `07 Syntheses/` and link back.
 - **Skill Note** — understanding of a method, technique, or tool. Tracks both objective content and personal learning state.
@@ -40,7 +41,7 @@
 
 | Tag | Applied To |
 |---|---|
-| `#primary-node` | Primary Nodes |
+| `#knowledge-node` | Knowledge Nodes |
 | `#relationship-node` | Relationship Nodes |
 | `#literature` | Citation notes and reading journals (Reading Note Bundles) |
 | `#project` | Projects |
@@ -58,7 +59,7 @@
 
 ## Quick-Add
 
-- [[09 Templates/T Primary Node|New Primary Node →]]
+- [[09 Templates/T Knowledge Node|New Knowledge Node →]]
 - [[09 Templates/T Relationship Node|New Relationship Node →]]
 - [[09 Templates/T Literature Note|New Citation Note →]]
 - [[09 Templates/T Reading Journal|New Reading Journal →]]

@@ -23,7 +23,7 @@ Daily Notes represent a distinct philosophical category from other vault notes:
 |---|---|---|
 | **Daily Note** | Adds suggested links only; never edits content | Yes — this is the authoritative version |
 | **Reading Journal** | Light grammar/punctuation; [bracketed clarifications] | Yes |
-| **Primary Node / Synthesis / Open Question** | May restructure, add, or edit content as directed | No — these are collaborative |
+| **Knowledge Node / Synthesis / Open Question** | May restructure, add, or edit content as directed | No — these are collaborative |
 
 ---
 

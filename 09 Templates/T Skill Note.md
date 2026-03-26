@@ -17,7 +17,7 @@ understanding-level:
 
 # {{title}}
 
-> **Node type:** Skill Note — tracks understanding of a method, technique, or analytical approach. Combines factual content with explicit learning state. Unlike Primary Nodes, this note is allowed to track personal understanding alongside the objective content.
+> **Node type:** Skill Note — tracks understanding of a method, technique, or analytical approach. Combines factual content with explicit learning state. Unlike Knowledge Nodes, this note is allowed to track personal understanding alongside the objective content.
 
 ---
 

@@ -19,10 +19,9 @@ status: in-progress
 ## Separation Principle
 
 **This note:** your thoughts, your voice — messy, incomplete, tentative.
-**Synthesis notes:** processed integration — only created separately and explicitly, never back-ported here.
-**Literature note:** distilled summary after reading — [[]] (link to companion Literature Note).
+**Citation note:** distilled summary of the source — [[]] (link to companion Citation Note).
 
-These three never merge. Entries here are not reorganized or synthesized. Synthesis notes do not feed back into this journal.
+These two files are the complete bundle. They never merge. Entries here are not reorganized or synthesized. Synthesis is not part of this bundle — if a synthesis arises, it lives in `07 Syntheses/` and is created separately, only on explicit request.
 
 ---
 

@@ -63,7 +63,7 @@ last-updated:
 
 ## Related Knowledge
 
-- **Primary Nodes:**
+- **Knowledge Nodes:**
 - **Relationship Nodes:**
 - **Literature:**
 - **Syntheses:**

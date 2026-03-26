@@ -1,18 +1,26 @@
 # Reading Notes — Index
 
-Reading Notes cover all reading sources: papers, books, articles, reports, blog posts. Each source gets a **bundle** of up to three related files, kept strictly separate:
+Reading Notes cover all reading sources: papers, books, articles, reports, blog posts. Each source gets a **bundle of exactly two files**, always kept strictly separate:
 
 | File | Purpose | Lives here? |
 |---|---|---|
-| **Citation note** | What the source is — metadata, main argument, key points, reception | ✅ `04 Reading Notes/[Source Name]/` |
-| **Reading journal** | Your thoughts, reactions, and questions *as you read* — raw, voice-preserved, dictation-friendly | ✅ `04 Reading Notes/[Source Name]/` |
-| **Synthesis** | Emergent ideas that transcend the source — only created on request | ❌ `07 Syntheses/` (linked from here) |
+| **Citation note** | What the source is — metadata, main argument, key points, takeaways — close to the source, no interpretation | ✅ `04 Reading Notes/[Status]/[Source Name]/` |
+| **Reading journal** | Your thoughts, reactions, and questions *as you read* — raw, voice-preserved, dictation-friendly | ✅ `04 Reading Notes/[Status]/[Source Name]/` |
 
-Each source gets its own subdirectory inside `04 Reading Notes/`. The citation note and reading journal live together in that subdirectory, always kept separate from each other. Syntheses live in `07 Syntheses/` and link back.
+Synthesis is **not** part of the bundle. If a source contributes to a synthesis, that note lives in `07 Syntheses/` and is created separately, only on explicit request.
 
-Directory and file naming:
+Sources move through three status directories as you engage with them:
+
 ```
 04 Reading Notes/
+  Inbox/             ← citation stub exists; not yet actively reading
+  Currently Reading/ ← reading journal active
+  Completed/         ← fully read; citation note finalized
+```
+
+Within each status directory, bundles follow the naming:
+```
+[Status]/
   [Author(s) Year — Short Title]/
     [Author(s) Year — Short Title — Citation].md
     [Author(s) Year — Short Title — Reading Journal].md
@@ -20,9 +28,7 @@ Directory and file naming:
 
 ---
 
-## Reading Queue
-
-*Sources currently being read.*
+## Currently Reading
 
 -
 
@@ -30,13 +36,13 @@ Directory and file naming:
 
 ## Completed
 
-*Sources fully read and citation note filled in.*
-
 -
 
 ---
 
-## By Source Type
+## Inbox
+
+### By Source Type
 
 ### Books
 
@@ -77,16 +83,15 @@ SORT year DESC
 
 ## Add a New Reading Note Bundle
 
-1. Create the citation note using: [[../09 Templates/T Literature Note|T Literature Note]]
-2. Create the reading journal using: [[../09 Templates/T Reading Journal|T Reading Journal]]
-3. Link both to each other in their frontmatter/body
-4. If a synthesis emerges, create it in `07 Syntheses/` and link back here
+1. Create a subdirectory inside `Inbox/`: `04 Reading Notes/Inbox/[Author Year — Short Title]/`
+2. Create the citation note using: [[../09 Templates/T Literature Note|T Literature Note]]
+3. When you begin actively reading, create the reading journal using: [[../09 Templates/T Reading Journal|T Reading Journal]] and move the bundle folder to `Currently Reading/`
+4. Move the bundle folder to `Completed/` when fully read
+5. Update this index when a source changes status
 
-Create a subdirectory: `04 Reading Notes/[Author Year — Short Title]/`
-
-Save files to:
-- `04 Reading Notes/Smith et al 2023 — short title/Smith et al 2023 — short title — Citation.md`
-- `04 Reading Notes/Smith et al 2023 — short title/Smith et al 2023 — short title — Reading Journal.md`
+File naming:
+- `04 Reading Notes/Inbox/Smith et al 2023 — short title/Smith et al 2023 — short title — Citation.md`
+- `04 Reading Notes/Currently Reading/Smith et al 2023 — short title/Smith et al 2023 — short title — Reading Journal.md`
 
 ---
 

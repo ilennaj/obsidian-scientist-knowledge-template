@@ -16,7 +16,9 @@ origin-note: "[[]]"
 
 # {{title}}
 
-> **Node type:** Open Question — one focused question per note. Interpretation and synthesis are not the goal here; the goal is to specify the question precisely enough to eventually answer it.
+> **Node type:** Open Question — one focused question per note. The goal is to specify the question precisely enough to eventually answer it.
+>
+> Open questions also serve as a prompt for **directed vault synthesis**: ask an AI collaborator to survey what is already in the vault and suggest possible approaches or partial answers based on what you already know. The "What Is Currently Known" and "Possible Approaches to Answering" sections below are designed to support this. See [[../00 Designer's Guide#When to Make an Open Question|00 Designer's Guide — When to Make an Open Question]].
 
 ---
 
@@ -61,7 +63,7 @@ origin-note: "[[]]"
 
 ## Related Nodes
 
-- **Primary Nodes:**
+- **Knowledge Nodes:**
 - **Relationship Nodes:**
 - **Literature:**
 - **Syntheses:**

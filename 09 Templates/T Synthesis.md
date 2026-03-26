@@ -14,11 +14,15 @@ context:
   # What domain or framing is this synthesis working within?
 goal:
   # What question or decision is this synthesis trying to support?
+prompted-by:
+  # What observation or pattern made a synthesis seem warranted?
+  # (reading journal connection, daily note integration, recurring cross-note observation, audience-facing need)
 ---
 
 # {{title}}
 
-> **Node type:** Synthesis — explicit integration and interpretation across nodes. This is *not* primary information. All source material lives in linked nodes.
+> **Node type:** Synthesis — explicit integration and interpretation across multiple nodes. This is *not* primary information; all source material lives in linked nodes.
+> **Synthesis is opt-in.** This note exists because it was explicitly requested — not auto-generated. See [[../00 Designer's Guide#When to Make a Synthesis|00 Designer's Guide — When to Make a Synthesis]] for when a synthesis is warranted.
 
 ---
 
@@ -29,6 +33,7 @@ goal:
 | **Audience** |  |
 | **Context / Domain** |  |
 | **Goal / Question Being Addressed** |  |
+| **Prompted By** |  |
 
 ---
 

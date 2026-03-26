@@ -1,6 +1,6 @@
 # Field Context
 
-*This note describes your research context. Fill it in when you first set up the vault and update it as your focus evolves. It orients how Priority Interests are organized, what tends to live in Primary Nodes, and how Relationship Nodes are framed.*
+*This note describes your research context. Fill it in when you first set up the vault and update it as your focus evolves. It orients how Priority Interests are organized, what tends to live in Knowledge Nodes, and how Relationship Nodes are framed.*
 
 ---
 
@@ -27,7 +27,7 @@
 
 ## Scale Map
 
-*Optional but useful: sketch the levels of organization relevant to your work, what objects live at each level, and what questions operate there. Provides a reference frame for Primary Nodes and Relationship Nodes.*
+*Optional but useful: sketch the levels of organization relevant to your work, what objects live at each level, and what questions operate there. Provides a reference frame for Knowledge Nodes and Relationship Nodes.*
 
 | Level / Scale | Key Objects | Key Questions |
 |---|---|---|

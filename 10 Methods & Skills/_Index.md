@@ -1,6 +1,6 @@
 # Methods & Skills — Index
 
-Skill Notes track understanding of methods, techniques, and analytical approaches — statistics, computational methods, analysis pipelines, mathematical frameworks. Unlike Primary Nodes, these notes explicitly track personal understanding alongside objective content, making them learning artifacts as well as reference material.
+Skill Notes track understanding of methods, techniques, and analytical approaches — statistics, computational methods, analysis pipelines, mathematical frameworks. Unlike Knowledge Nodes, these notes explicitly track personal understanding alongside objective content, making them learning artifacts as well as reference material.
 
 ---
 

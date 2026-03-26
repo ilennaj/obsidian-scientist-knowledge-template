@@ -17,9 +17,9 @@ study-type:
 
 # {{title}}
 
-> **Node type:** Reading Note — Citation. One half of a reading note bundle. This file captures what the source *is*: metadata, main argument, key points, and takeaways — close to the source, without interpretation.
+> **Node type:** Reading Note — Citation. One of two files in a reading note bundle. This file captures what the source *is*: metadata, main argument, key points, and takeaways — close to the source, without interpretation.
 > Companion reading journal: `[Author Year — Short Title — Reading Journal].md`
-> Syntheses: [[../07 Syntheses/_Index|07 Syntheses]] — created separately, on request only.
+> Synthesis is **not** part of this bundle. If this source contributes to a synthesis, that note lives in [[../07 Syntheses/_Index|07 Syntheses]] and is created separately, only on explicit request.
 
 ---
 
@@ -85,7 +85,7 @@ study-type:
 
 ## Related Nodes
 
-- **Primary Nodes:**
+- **Knowledge Nodes:**
 - **Relationship Nodes:**
 - **Other Literature:**
 - **Priority Interests:**

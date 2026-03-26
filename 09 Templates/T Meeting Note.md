@@ -14,9 +14,16 @@ last-updated:
 
 # {{title}}
 
-> **Node type:** Meeting Note — factual record of discussion, decisions, and action items.
+> **Node type:** Meeting Note — **hybrid**. The *Meeting Summary* section is voice-preserved: your raw account of what happened, never reorganized or rewritten by the AI. Everything below the divider is collaborative: the AI structures key points, decisions, action items, and knowledge links based on your summary and any additional input.
 
 ---
+
+## Meeting Summary
+
+*Your raw account of the meeting — dictated or typed, unfiltered. What happened? What was said? What was the mood or energy? What stood out? Write this first, before anything else. The AI will never touch this section.*
+
+---
+<!-- AI-collaborative sections below -->
 
 ## Context / Purpose
 
@@ -50,7 +57,7 @@ last-updated:
 
 ## Information That Should Become Nodes
 
-*Did this meeting surface content that belongs in a Primary Node, Literature Note, or Relationship Node?*
+*Did this meeting surface content that belongs in a Knowledge Node, Literature Note, or Relationship Node?*
 
 -
 
@@ -66,7 +73,7 @@ last-updated:
 
 - **Project:** [[05 Projects/]]
 - **Previous meeting:** [[06 Meetings/]]
-- **Related primary nodes:** [[02 Primary Nodes/]]
+- **Related knowledge nodes:** [[02 Knowledge Nodes/]]
 
 ---
 
